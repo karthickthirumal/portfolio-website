@@ -1,0 +1,59 @@
+body {
+  font-family: 'Montserrat', sans-serif;
+  margin: 0;
+  background-color: #1e1e1e; /* Dark background as seen in the image */
+  color: #ffffff; /* Light text for contrast */
+}
+
+.modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #2c2c2c;
+  padding: 2rem;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+  max-width: 800px;
+  width: calc(100% - 10cm); /* Ensures 5cm margin on left and right */
+  right: 5cm; /* Pushes modal content away from right edge */
+  color: #fff;
+  box-sizing: border-box;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #444;
+  margin-bottom: 1rem;
+}
+
+.modal-header h2 {
+  margin: 0;
+  font-weight: 700;
+}
+
+.close {
+  display: none; /* Hides the × mark */
+}
+
+.modal-content p {
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.social-icons {
+  margin-top: 1rem;
+  font-size: 24px;
+}
+
+.social-icons i {
+  margin-right: 15px;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.social-icons i:hover {
+  color: #1da1f2; /* Twitter blue as hover example */
+}
+

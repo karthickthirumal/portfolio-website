@@ -1,0 +1,96 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Montserrat', sans-serif;
+  background: #202326; /* fixed background */
+  color: #f1f1f1;
+  width: 1000px; /* ✅ fixed width */
+  min-height: 10000px; /* fixed height */
+  overflow: auto; /* scroll if content overflows */
+}
+
+/* Experience Container */
+.experience-box {
+  background: rgba(30, 30, 30, 0.95);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+  border-radius: 18px;
+  padding: 40px 50px;
+  width: 900px; /* fixed width */
+  margin: 40px auto;
+  backdrop-filter: blur(10px);
+  overflow: visible;
+  height: auto;
+}
+
+/* Header Section */
+.experience-box h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.experience-box h3 {
+  font-size: 20px;
+  margin: 5px 0;
+  font-weight: 600;
+  color: #e0e0e0;
+}
+
+.experience-box .company {
+  font-weight: 600;
+  color: #bdbdbd;
+  margin-bottom: 5px;
+}
+
+.experience-box .duration {
+  color: #999;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+/* Section Titles */
+.experience-box strong {
+  display: block;
+  margin-top: 20px;
+  color: #f8f8f8;
+  font-weight: 600;
+}
+
+/* Bullet List Styling */
+.experience-box ul {
+  list-style-type: disc;
+  padding-left: 20px;
+  color: #d3d3d3;
+  line-height: 1.6;
+}
+
+.experience-box ul li {
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+/* Image */
+.experience-box img {
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #ffffff20;
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.1);
+  margin-bottom: 20px;
+}
+
+/* Footer / Link */
+.experience-box a {
+  color: #66c2ff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.experience-box a:hover {
+  text-decoration: underline;
+}

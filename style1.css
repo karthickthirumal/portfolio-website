@@ -1,0 +1,29 @@
+/* Reset some basic styles */
+* {
+  margin: 40px;
+  padding: 40;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: linear-gradient(135deg, #1f1f1f, #3b3b3b);
+  color: #ffffff;
+  height: 180vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+h1 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+p {
+  font-size: 16px;
+  color: #cccccc;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
